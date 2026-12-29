@@ -1,3 +1,5 @@
+// Source of https://jepa.uk (Cloudflare Worker, no libraries). Put your own address in the next line.
+const HTML = 'mailto:you@example.com';
 /* ---------- every fact about me: the 3D version, the classic version and the PDF are all built from this ---------- */
 const MAIL = HTML.match(/mailto:([^"?]+)/)[1];
 const LINKEDIN = "https://www.linkedin.com/in/mirrakhmon-khaydarov-2772602a6/", GITHUB = "https://github.com/Mirrakhmon", PDF_URL = "/cv/Mirraxmon-Xaydarov-CV.pdf";
